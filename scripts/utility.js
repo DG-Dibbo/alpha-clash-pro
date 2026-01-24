@@ -13,12 +13,34 @@ function getRandomAlphabets(){
     const alphabetSplit = alphabetstring.split('');
     const index = Math.round(Math.random()*25);
     
-    return alphabetLetter = alphabetSplit[index];
+    return alphabetSplit[index];
 }
 
 function setBackgroundColor(elementID){
     const element = document.getElementById(elementID);
     element.classList.add('bg-orange-300');
+}
+
+function removeBackgroundColor(elementID){
+    const element = document.getElementById(elementID);
+    element.classList.remove('bg-orange-300');
+}
+
+
+function getValueTextById(elementID){
+    const element = document.getElementById(elementID);
+    return parseInt(element.innerText);
+}
+
+function setValueTextById(elementID,value){
+    const element = document.getElementById(elementID);
+    element.innerText = value;
+}
+
+function getElementTextById(elementID){
+    const element = document.getElementById(elementID);
+    const text = element.innerText;
+    return text;
 }
 
 // function getRandomAlphabets(){
